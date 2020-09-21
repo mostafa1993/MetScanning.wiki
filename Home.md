@@ -23,8 +23,7 @@
 
    <img src="http://latex.codecogs.com/svg.latex?\mathrm{Noise~rejection~fraction}=&space;1&space;-&space;\frac{\mathrm{Numerator}}{\mathrm{Denominator}}" title="http://latex.codecogs.com/svg.latex?\mathrm{Noise~rejection~fraction}= 1 - \frac{\mathrm{Numerator}}{\mathrm{Denominator}}" />
 
-&nbsp; &nbsp; &nbsp; &nbsp; In which the Numerator and the Denominator are histograms filled by events passing the filter and filled by all the events respectively, in the  
-&nbsp; &nbsp; &nbsp; &nbsp; corresponding control region.  
+   In which the Numerator and the Denominator are histograms filled by events passing the filter and filled by all the events respectively.
 <br/>
 <br/>
 
